@@ -1,0 +1,14 @@
+{
+  "include": ["src", "tests", "experiments", "audit"],
+  "exclude": [
+    "**/__pycache__",
+    "**/.venv",
+    "**/scratch",
+    "**/reports"
+  ],
+  "pythonPath": ".venv/bin/python3",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.11"
+}
